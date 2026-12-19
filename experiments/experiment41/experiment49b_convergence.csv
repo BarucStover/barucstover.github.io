@@ -1,0 +1,433 @@
+sigma,alpha,seed,comparison,metric,case,value
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",9.76635349037025e-07
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.007635574298448744
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",5.339525227521236e-07
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.04681632080256937
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",3.4668218162892117e-07
+0.7,0.5,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.03793443378446881
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.09211341732402922
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.6815525423349489
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.14908360895880768
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.4412909771445528
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.05422999384414329
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.013675988781400542
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.036196576208489484
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.11548191549000153
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.15847963099269524
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.3156914353754092
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.29093541649401644
+0.7,0.5,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.17454293563281476
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",6.141656017089048e-08
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.0982226017475227e-08
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",3.379608393139222e-08
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",3.6354722399156714e-08
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",2.0496405683800845e-08
+0.7,0.5,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",2.190419723380188e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",3.179447749523945e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",1.931651527620204e-07
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",2.4796971587193184e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",8.171868737250065e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",1.5063505998114124e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",2.879565919045035e-09
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",1.2690760109457244e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.1677388728204008e-07
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",4.0606575435475634e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",6.652056472322698e-08
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",3.0459832367490947e-07
+0.7,0.5,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",6.128834817431539e-08
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",1.5909043082906749e-07
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.06256060148231968
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",1.71881449073652e-07
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.014167341880301443
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.4047155016960744e-07
+0.7,0.5,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.01884001058646856
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.09048046796864599
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.5073195587952362
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.05377670959767977
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.3017008453033284
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.3102323952185966
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.13609146704811148
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.4126326462471235
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.04381533718684194
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.1039544472920575
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.16915821981169799
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.0028480928094727354
+0.7,0.5,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.02055759236144586
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",1.0209274536876478e-08
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",2.0295296443428867e-08
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",1.1740972527540805e-08
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",1.022016937746173e-08
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",8.862565792355781e-09
+0.7,0.5,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",1.5635572836458778e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",5.339309411267479e-10
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",7.538503377091388e-09
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",5.510472478320594e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",3.849647423059821e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",2.680764943363556e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",1.2026356910332936e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",2.1077331657792797e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",3.792205460761977e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",2.8153312126022456e-08
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",3.0508223725078665e-09
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",8.378073568238165e-09
+0.7,0.5,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",3.4673560758702315e-08
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",1.3125586251216959e-07
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.016509830742932774
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",1.34997311773688e-07
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.00648340685221821
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.3239719021118646e-07
+0.7,0.5,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.009276612324078837
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.08495709295690579
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.04373319091626765
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.004608996898995604
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.03856243860263353
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.024765318413076165
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.0037338695575928615
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.01865468725195485
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.01945527304217326
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.039051714817601724
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.01941173114435968
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.01867322775510949
+0.7,0.5,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.0002708233836178353
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",8.222641234567618e-09
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.1035508062917643e-08
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",8.4418387835683e-09
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",1.7430443532973072e-08
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",8.300452214449194e-09
+0.7,0.5,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",7.974621407669247e-09
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",8.947985130625113e-09
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",5.566243299615081e-09
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",1.2945627569926899e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",3.0473531809072085e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",6.2735212580378175e-09
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",1.2135434324100913e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",2.7374146061021065e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",8.302149792638325e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",1.1585721271245575e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",7.356075082398661e-09
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",1.4510433188341665e-08
+0.7,0.5,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.5376388051713263e-08
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",2.3710549668098935e-07
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.023930270637698925
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",2.0082984319991226e-07
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.00656139953130952
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.498162257584923e-07
+0.7,0.5,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.011027210771985874
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.30125615311063747
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.01778857534462952
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.08897413213413535
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.003923105895572571
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.03562802195625264
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.013288641995498951
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.06226819083994209
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.026140280587197435
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.12410437168147403
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.026066446499097173
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.08641586821520703
+0.7,0.5,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.023246224382897928
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",1.4887111432493327e-08
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.0035262509866527e-08
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",1.2646745206623677e-08
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",1.1903837693338915e-08
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",9.453136717851862e-09
+0.7,0.5,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",2.019078926274176e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",3.7086993920354416e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",2.784859010063201e-10
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",3.995199904238689e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",8.739091006404465e-09
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",2.1449304665743796e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",4.8056789214712126e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",4.7744308714903205e-09
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",2.1088183976836206e-09
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",3.900834855130597e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",8.412955643244402e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",1.2147285205488245e-08
+0.7,0.5,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",3.095637438749188e-08
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",3.4364530520913927e-06
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.060824349324740214
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",1.1046022106442344e-06
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.15494746834273554
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",8.176827612171866e-06
+0.9,0.6,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.026057588642007065
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.044621059960743725
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.1133809796904881
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.8404607970801234
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.16004314487010163
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.0562766451930754
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.30282852223916557
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.09157022353603672
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.12717259243403234
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.15715562599464938
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.0722735032354016
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.5943383345489641
+0.9,0.6,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.7820494571407615
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",2.1180153690625314e-07
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",2.461433772082966e-08
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",6.888476955513312e-08
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",2.0391432642430374e-07
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",5.190991397563405e-07
+0.9,0.6,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",2.5979371598428003e-08
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",2.7432797922166685e-08
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",2.2040251446142634e-07
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",6.561163716778395e-07
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",4.399912933550354e-06
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",1.9691598573956526e-08
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",1.3381844254922726e-07
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",2.2958598266953345e-07
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.7205216242821564e-06
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",3.552708105480917e-08
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",1.205721367192325e-08
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",5.824687132616191e-07
+0.9,0.6,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",3.4539055473459257e-06
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",1.3453696034448903e-06
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.2814145185811533
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",2.7247106593186743e-07
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.08433995517920434
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",2.894928148017284e-05
+0.9,0.6,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.30034992808218314
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.018845998354124815
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.185639685447067
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.3889765748147189
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",1.3800939931603324
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.004242527626418191
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.7544669989564188
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.7844886901256303
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",6.768103751130624
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.05175663804618047
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.2745483420648043
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",3.961522967204344
+0.9,0.6,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.3529719535715206
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",8.652772065520509e-08
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",9.293470301652285e-08
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",1.6798683777352608e-08
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",1.6543375780386782e-08
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.7832078822999087e-06
+0.9,0.6,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",1.051207298985446e-07
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",1.258200155174194e-09
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",2.2426486223636743e-08
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",2.668769729652354e-07
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",3.968640581053506e-06
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",2.162506707037437e-08
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",5.8616842935066416e-08
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",7.277299334251808e-06
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.3789202260028333e-06
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",7.068834406709357e-11
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",8.479341673250929e-09
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",2.1508806735681674e-08
+0.9,0.6,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",2.8265256416304396e-05
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",1.195215201810207e-07
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.4653793676373003
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",3.725031826329328e-07
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.14661253441249428
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",5.702540327168215e-07
+0.9,0.6,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.013379357644321466
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.06793572499101241
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.11626267579389493
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",1.2970665676397335
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",6.955862983072134
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.005264700941673084
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.003778695218613848
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",1.4015169526780369
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",2.1685633615106568
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.049503624219570774
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.13720155211760066
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",3.3379435527874697
+0.9,0.6,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.3241313627116995
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",7.4479125644622e-09
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",7.323718503871035e-08
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",2.3414145344791137e-08
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",4.991212432248204e-08
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",3.5763180472603295e-08
+0.9,0.6,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",2.6308322575996357e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",3.669330528310866e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",3.263478376425155e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",7.867492648472307e-07
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",1.5157814203803355e-07
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",1.23559404485718e-07
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",6.573974964396712e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",3.524424130318948e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",7.924427798400302e-07
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",3.004508819515195e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",6.117937623173475e-08
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",1.3744428004613951e-06
+0.9,0.6,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",3.6712815743022986e-07
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",5.477864838399071e-07
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.046424181170443335
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",1.445488590490207e-07
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.021966758058470925
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.1546459222078198e-07
+0.9,0.6,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.0821839410886695
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.1208792101005011
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.16442303500095612
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.35294043942863806
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.3344762040351188
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.23410979483806038
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.7071794409658718
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.17427509356308302
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.7073139858044033
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.34033237091186663
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",1.1935650845708388
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.25221233054583264
+0.9,0.6,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.7653059043150557
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",3.39095123091937e-08
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.6362096844080298e-08
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",8.981453081258195e-09
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",6.335264313150901e-09
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",6.763649584851095e-09
+0.9,0.6,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",2.9635925880011627e-08
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",5.51371975854309e-10
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",2.2176406488938483e-08
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",3.71728315663733e-09
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",2.558718916745306e-07
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",5.7076392501187456e-08
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",1.1034764391126828e-07
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",1.2452548192598556e-07
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.9660653660658056e-07
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",7.659239376067717e-08
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",1.3851303037881735e-07
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",7.740047636151104e-08
+0.9,0.6,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.2060756021670116e-07
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",3.9061230580617057e-07
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.002333834850726746
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",2.7067708988082195e-07
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.0035505194480802
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.2439951160847507e-07
+1.2,0.7,5000,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.007742552622963389
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.000797963483568781
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.016925494608265645
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.005179489330460196
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.019142684325208603
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.027965368532834267
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.03440850040079457
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.08956884037968438
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.016578792891002614
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.013016833571177555
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.055344577793389416
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.005221001025975669
+1.2,0.7,5000,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.001623649153402476
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",2.4189691791298706e-08
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",9.497740094399632e-09
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",1.6753004677960703e-08
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",1.0247485304759607e-08
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",7.805443985597904e-09
+1.2,0.7,5000,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",7.175480598586859e-09
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",9.299243292071324e-09
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",8.15731691083954e-08
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",7.927295708753945e-09
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",1.0746384965232281e-07
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",2.223870421147467e-09
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",2.498393403271848e-08
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",2.9297181569631903e-08
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",2.0711507686677066e-07
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",3.017047944808837e-09
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",1.9414263530137532e-08
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",1.4010881543846665e-07
+1.2,0.7,5000,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.8485719842364912e-07
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",5.860264160051365e-08
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.06423329901137885
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",1.081132919023009e-07
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.15446348111790673
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",8.118058827943919e-08
+1.2,0.7,5001,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.006115968878565081
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.003925535435017835
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.10230387247322703
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.005542474574017853
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",1.8695966329038962
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.014177191998995253
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.014168190239020495
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.1866529521245628
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.3580188613998593
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.0015345003762643472
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.07357418760738721
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.32175518719953666
+1.2,0.7,5001,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.181624040217216
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",3.665510367456548e-09
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.0264872229992505e-08
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",6.801852109328266e-09
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",7.275243293219935e-07
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",4.987850438231689e-09
+1.2,0.7,5001,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",5.544029513249171e-09
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",1.1307312419717164e-08
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",2.222546369168299e-08
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",1.235369474494874e-07
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",7.793027161223653e-06
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",2.136363352889248e-08
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",5.246915235623817e-09
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",2.4623281191793467e-09
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.1394321886015746e-07
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",8.830337350218542e-09
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",1.9664083694692636e-09
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",2.5764931460559026e-07
+1.2,0.7,5001,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.1048782552203207e-06
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",3.401812259662407e-08
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.0345307035684933
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",7.502332622505437e-08
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.02288288496871834
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.3387977695206166e-07
+1.2,0.7,5002,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.005134632579256351
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.013458209953945977
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.004092832090393017
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.03226226463495596
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.1036208973003585
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.030118644052167243
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.06785774265947442
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.09896707019022177
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",0.14855252409041034
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.028842164620874744
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.02642758811501711
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.010016407124945115
+1.2,0.7,5002,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.12770965810120538
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",2.0967079183975557e-09
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",3.2820850759396336e-09
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",4.8856516610129574e-09
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",2.8842321520700098e-08
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",8.203327517275483e-09
+1.2,0.7,5002,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",1.0582913934076288e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",4.6749896176478956e-09
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",9.597760142199263e-09
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",4.7672282121880016e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",3.230308993629194e-07
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",1.135164784393794e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",6.529920515419008e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",8.144102314755486e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",2.546144568099651e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",3.048443319997318e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",2.862974302075827e-09
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",6.660071671937828e-08
+1.2,0.7,5002,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.7146548181301569e-07
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'passive')",1.244202629535618e-07
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('two_cluster', 'reduced')",0.02701646349802403
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'passive')",8.45240719915541e-08
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('three_cluster', 'reduced')",0.009039052138763465
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'passive')",2.576967514933415e-07
+1.2,0.7,5003,0.04_vs_0.02,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",0.1833158785624183
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",0.027254316945940785
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",0.1196205698168864
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",0.05020546980424889
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",0.0019488881188075569
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",0.08759818358868454
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",0.010857940205339034
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",0.21687374428510864
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.1768980953828212
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",0.09453481788632967
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",0.03899777942596838
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",0.04326550103048543
+1.2,0.7,5003,0.04_vs_0.02,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",0.9092166263925479
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'passive')",7.748261365847497e-09
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('two_cluster', 'reduced')",1.9189722172407997e-08
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'passive')",5.349791720732355e-09
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('three_cluster', 'reduced')",2.6849503731440905e-09
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'passive')",1.627823847938359e-08
+1.2,0.7,5003,0.02_vs_0.01,trajectory_max_abs_error,"('sparse_cluster', 'reduced')",9.585281396384815e-07
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 2.5, 10.0)",4.538843537127413e-09
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 10.0, 20.0)",1.108109959346848e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 20.0, 40.0)",1.2854036945952885e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'three_cluster', 40.0, 60.0)",1.3256763886637657e-07
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 2.5, 10.0)",3.567450690411533e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 10.0, 20.0)",3.361613787333795e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 20.0, 40.0)",3.983795138218227e-07
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('two_cluster', 'sparse_cluster', 40.0, 60.0)",1.0846890767801654e-06
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 2.5, 10.0)",1.2267200588667038e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 10.0, 20.0)",2.7840841632098545e-08
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 20.0, 40.0)",2.8079654046386793e-07
+1.2,0.7,5003,0.02_vs_0.01,gain_abs_error,"('three_cluster', 'sparse_cluster', 40.0, 60.0)",1.1756754065839203e-05

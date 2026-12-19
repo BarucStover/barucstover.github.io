@@ -1782,6 +1782,149 @@ protocol, not forcing strength or frequency alone.
 
       </div>
     </details>
+
+    <details class="numerical-methods">
+      <summary>Experiments 41–49C — Pulse Interventions and Information Persistence</summary>
+      <div class="methods-content">
+
+<h3>Research question</h3>
+<p>
+Can temporarily reducing coupling improve the distinguishability
+of oscillator populations with different hidden phase
+configurations but identical initial synchronization?
+</p>
+
+<h3>Model and intervention</h3>
+<p>
+The experiments use 72 globally coupled Kuramoto–Sakaguchi
+oscillators and compare passive observations against a
+temporary reduction of coupling strength.
+</p>
+
+<div class="equation">
+\\[
+K(t)=
+\\begin{cases}
+K_0+A, &amp; 1\\leq t&lt;2.5,\\\\
+K_0, &amp; \\text{otherwise}.
+\\end{cases}
+\\]
+</div>
+
+<p>
+The baseline coupling is \\(K_0=1.5\\).
+The principal intervention sets \\(A=-1.5\\), temporarily
+removing coupling. Statistical separation is computed from
+differences in synchronization trajectories under an assumed
+Gaussian observation-noise standard deviation of 0.05.
+</p>
+
+<h3>Experiments 41–43 — Initial findings</h3>
+<p>
+Experiment 41 found increased trajectory distinguishability
+under reduced coupling in 10 of 12 tested populations.
+Experiment 42 identified a coupling reduction lasting 1.5
+simulation-time units as the highest-scoring intervention
+within its tested optimization grid. Independent holdout
+validation showed improved separation in 40 of 48 populations.
+</p>
+
+<p>
+Experiment 43 found that the advantage depended strongly on
+frequency dispersion and phase lag. Reduced coupling was
+not uniformly beneficial across all tested parameter regimes.
+</p>
+
+<h3>Experiments 44–46 — Robustness</h3>
+<p>
+Experiment 44 mapped 56 parameter combinations and reported
+23 with positive mean information gain and 33 with negative
+mean gain for its sampled populations. Experiment 45 tested
+eight selected regimes with independent populations; one
+had a positive bootstrap interval, while seven remained
+inconclusive.
+</p>
+
+<p>
+Experiment 46 compared three constructed initial-state
+families across four parameter regimes. Six comparisons
+had positive bootstrap intervals and six remained
+inconclusive. These findings do not establish a universal
+parameter boundary or generalize to arbitrary initial states.
+</p>
+
+<h3>Experiments 47–48 — Observation timing</h3>
+<div class="finding">
+The information advantage can emerge after the coupling
+intervention ends rather than during the intervention itself.
+</div>
+
+<p>
+Experiment 47 separated observations into pre-intervention,
+intervention, and post-intervention windows. Experiment 48
+extended the observation period to 20 simulation-time units.
+Positive mean post-intervention gains persisted in several
+tested windows, with duration and uncertainty depending on
+the parameter regime.
+</p>
+
+<h3>Experiments 49–49C — Long-term numerical validation</h3>
+<p>
+Experiment 49 extended observations to time 60 but initially
+showed substantial sensitivity to integration step size.
+Experiment 49B confirmed trajectory discrepancies and
+changes in information-gain signs in the original
+implementation.
+</p>
+
+<p>
+Experiment 49C corrected the treatment of the switching
+events by aligning integration steps with the exact pulse
+boundaries at times 1.0 and 2.5.
+</p>
+
+<p>
+Across three tested parameter regimes and four seeds,
+successive step refinements produced decreasing
+trajectory and information-gain discrepancies.
+The finest comparison, nominal step sizes 0.01 and 0.005,
+gave maximum trajectory discrepancies between
+3.92 × 10⁻⁹ and 1.11 × 10⁻⁷.
+There were no information-gain sign changes across
+the 48 comparisons per regime at each refinement.
+</p>
+
+<div class="finding">
+Event-aligned integration substantially improved numerical
+consistency. However, the original time-60 population
+statistics have not yet been recomputed with the corrected
+integrator and should not be treated as validated findings.
+</div>
+
+<h3>Current interpretation</h3>
+<p>
+Temporary desynchronization can increase information about
+hidden initial-state differences in selected populations and
+parameter regimes. The benefit depends on the dynamical
+regime, measurement window, and preparation of the populations.
+It is not a general theorem about synchronization or
+information recovery.
+</p>
+
+<h3>Reproducibility</h3>
+<p>
+<a href="../experiments/experiment41/experiment49c.py">Event-aligned
+convergence script</a> ·
+<a href="../experiments/experiment41/experiment49c_convergence.csv">
+Convergence results</a> ·
+<a href="../experiments/experiment41/experiment47_windows.csv">
+Temporal information results</a> ·
+<a href="../experiments/experiment41/experiment48_persistence.csv">
+Persistence results</a>
+</p>
+
+      </div>
+    </details>
     </section><details class="numerical-methods" id="numerical-methods">
 <summary>Numerical Methods</summary>
 <div class="methods-content">
