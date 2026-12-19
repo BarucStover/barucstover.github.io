@@ -1,39 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Figure 3 · Event-aligned RK4 convergence">
-<rect width="100%" height="100%" fill="#101720"/>
-<text x="95" y="45" fill="#dce6f1" font-size="24" font-family="sans-serif">Figure 3 · Event-aligned RK4 convergence</text>
-<line x1="95.00" y1="95" x2="95.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="95.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="269.00" y1="95" x2="269.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="269.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="443.00" y1="95" x2="443.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="443.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="617.00" y1="95" x2="617.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="617.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="791.00" y1="95" x2="791.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="791.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="965.00" y1="95" x2="965.00" y2="475" stroke="#344153" opacity=".5"/>
-<text x="965.00" y="500" fill="#9caec1" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
-<line x1="95" y1="475.00" x2="965" y2="475.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="479.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">1e-10</text>
-<line x1="95" y1="399.00" x2="965" y2="399.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="403.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">2.5e-09</text>
-<line x1="95" y1="323.00" x2="965" y2="323.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="327.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">6.3e-08</text>
-<line x1="95" y1="247.00" x2="965" y2="247.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="251.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">1.6e-06</text>
-<line x1="95" y1="171.00" x2="965" y2="171.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="175.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">4e-05</text>
-<line x1="95" y1="95.00" x2="965" y2="95.00" stroke="#344153" opacity=".5"/>
-<text x="83" y="99.00" fill="#9caec1" font-size="13" text-anchor="end" font-family="sans-serif">0.001</text>
-<polyline points="288.33,388.51 481.67,323.21 868.33,276.89" fill="none" stroke="#76ddcb" stroke-width="2.5" stroke-linejoin="round"/>
-<polyline points="288.33,309.76 481.67,244.22 868.33,197.55" fill="none" stroke="#efbb76" stroke-width="2.5" stroke-linejoin="round"/>
-<polyline points="288.33,324.30 481.67,258.86 868.33,212.33" fill="none" stroke="#ed8a91" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="530.0" y="540" fill="#dce6f1" font-size="16" text-anchor="middle" font-family="sans-serif">Coarser integration timestep</text>
-<text transform="translate(25 285.0) rotate(-90)" fill="#dce6f1" font-size="16" text-anchor="middle" font-family="sans-serif">Maximum trajectory difference</text>
-<line x1="95" y1="67" x2="123" y2="67" stroke="#76ddcb" stroke-width="3"/>
-<text x="132" y="71" fill="#dce6f1" font-size="13" font-family="sans-serif">σ=0.70, α=0.50</text>
-<line x1="445" y1="67" x2="473" y2="67" stroke="#efbb76" stroke-width="3"/>
-<text x="482" y="71" fill="#dce6f1" font-size="13" font-family="sans-serif">σ=0.90, α=0.60</text>
-<line x1="95" y1="87" x2="123" y2="87" stroke="#ed8a91" stroke-width="3"/>
-<text x="132" y="91" fill="#dce6f1" font-size="13" font-family="sans-serif">σ=1.20, α=0.70</text>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="95" y="45" fill="#202832" font-size="24" font-family="sans-serif">Figure 3 · Event-aligned RK4 convergence</text>
+<line x1="95.00" y1="95" x2="95.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="95.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="269.00" y1="95" x2="269.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="269.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="443.00" y1="95" x2="443.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="443.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="617.00" y1="95" x2="617.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="617.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="791.00" y1="95" x2="791.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="791.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="965.00" y1="95" x2="965.00" y2="475" stroke="#e4e8ed" opacity=".5"/>
+<text x="965.00" y="500" fill="#536171" font-size="13" text-anchor="middle" font-family="sans-serif">0.0</text>
+<line x1="95" y1="475.00" x2="965" y2="475.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="479.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">1e-10</text>
+<line x1="95" y1="399.00" x2="965" y2="399.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="403.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">2.5e-09</text>
+<line x1="95" y1="323.00" x2="965" y2="323.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="327.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">6.3e-08</text>
+<line x1="95" y1="247.00" x2="965" y2="247.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="251.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">1.6e-06</text>
+<line x1="95" y1="171.00" x2="965" y2="171.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="175.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">4e-05</text>
+<line x1="95" y1="95.00" x2="965" y2="95.00" stroke="#e4e8ed" opacity=".5"/>
+<text x="83" y="99.00" fill="#536171" font-size="13" text-anchor="end" font-family="sans-serif">0.001</text>
+<polyline points="288.33,388.51 481.67,323.21 868.33,276.89" fill="none" stroke="#26856f" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="288.33,309.76 481.67,244.22 868.33,197.55" fill="none" stroke="#d28a32" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="288.33,324.30 481.67,258.86 868.33,212.33" fill="none" stroke="#c35a69" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="530.0" y="540" fill="#202832" font-size="16" text-anchor="middle" font-family="sans-serif">Coarser integration timestep</text>
+<text transform="translate(25 285.0) rotate(-90)" fill="#202832" font-size="16" text-anchor="middle" font-family="sans-serif">Maximum trajectory difference</text>
+<line x1="95" y1="67" x2="123" y2="67" stroke="#26856f" stroke-width="3"/>
+<text x="132" y="71" fill="#202832" font-size="13" font-family="sans-serif">σ=0.70, α=0.50</text>
+<line x1="445" y1="67" x2="473" y2="67" stroke="#d28a32" stroke-width="3"/>
+<text x="482" y="71" fill="#202832" font-size="13" font-family="sans-serif">σ=0.90, α=0.60</text>
+<line x1="95" y1="87" x2="123" y2="87" stroke="#c35a69" stroke-width="3"/>
+<text x="132" y="91" fill="#202832" font-size="13" font-family="sans-serif">σ=1.20, α=0.70</text>
+<rect x="95" y="95" width="870" height="380" fill="none" stroke="#89939e" stroke-width="1"/>
 </svg>

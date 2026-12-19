@@ -15,14 +15,14 @@ from experiment43 import simulate
 from experiment46 import make_states
 
 COLORS = {
-    "blue": "#82b8ee",
-    "cyan": "#76ddcb",
-    "amber": "#efbb76",
-    "red": "#ed8a91",
-    "grid": "#344153",
-    "text": "#dce6f1",
-    "muted": "#9caec1",
-    "background": "#101720",
+    "blue": "#397eb9",
+    "cyan": "#26856f",
+    "amber": "#d28a32",
+    "red": "#c35a69",
+    "grid": "#e4e8ed",
+    "text": "#202832",
+    "muted": "#536171",
+    "background": "#ffffff",
 }
 
 def svg_chart(title, xlabel, ylabel, series, filename,
@@ -69,7 +69,7 @@ def svg_chart(title, xlabel, ylabel, series, filename,
         parts.append(
             f'<rect x="{x1:.2f}" y="{T}" '
             f'width="{x2-x1:.2f}" height="{PH}" '
-            'fill="#efbb76" opacity=".11"/>'
+            'fill="#e0b777" opacity=".16"/>'
         )
         parts.append(
             f'<text x="{x1+8:.2f}" y="{T+20}" '
@@ -115,7 +115,7 @@ def svg_chart(title, xlabel, ylabel, series, filename,
         parts.append(
             f'<line x1="{L}" y1="{y:.2f}" '
             f'x2="{L+PW}" y2="{y:.2f}" '
-            f'stroke="#dce6f1" stroke-dasharray="5 5" '
+            f'stroke="#596575" stroke-dasharray="5 5" '
             'opacity=".6"/>'
         )
 
@@ -158,6 +158,11 @@ def svg_chart(title, xlabel, ylabel, series, filename,
             f'fill="{COLORS["text"]}" font-size="13" '
             f'font-family="sans-serif">{escape(s["label"])}</text>'
         )
+
+    parts.append(
+        f'<rect x="{L}" y="{T}" width="{PW}" height="{PH}" '
+        'fill="none" stroke="#89939e" stroke-width="1"/>'
+    )
 
     parts.append("</svg>")
 
