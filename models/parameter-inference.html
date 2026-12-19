@@ -1911,6 +1911,43 @@ It is not a general theorem about synchronization or
 information recovery.
 </p>
 
+
+<h3>Experimental figures</h3>
+
+<figure>
+  <img src="figures/experiment41_intervention_response.svg"
+       alt="Synchronization trajectories under passive and reduced coupling."
+       loading="lazy" style="width:100%;height:auto;">
+  <figcaption>
+    Figure 1. Example population responses at σ=0.70 and α=0.50,
+    seed 4000. Shading identifies the coupling intervention.
+  </figcaption>
+</figure>
+
+<figure>
+  <img src="figures/experiment47_temporal_gain.svg"
+       alt="Mean information gain before, during, and after the pulse."
+       loading="lazy" style="width:100%;height:auto;">
+  <figcaption>
+    Figure 2. Mean gain in trajectory separation across the
+    observation windows of Experiment 47. Each plotted value
+    averages 64 populations and three initial-state pairings.
+    Window midpoints locate the categories; the connecting
+    lines do not imply continuously sampled gain.
+  </figcaption>
+</figure>
+
+<figure>
+  <img src="figures/experiment49c_convergence.svg"
+       alt="Maximum RK4 trajectory disagreement across step refinements."
+       loading="lazy" style="width:100%;height:auto;">
+  <figcaption>
+    Figure 3. Numerical consistency improves under integration-step
+    refinement with exact event alignment. Differences compare
+    successive step sizes rather than exact analytical solutions.
+  </figcaption>
+</figure>
+
 <h3>Reproducibility</h3>
 <p>
 <a href="../experiments/experiment41/experiment49c.py">Event-aligned
